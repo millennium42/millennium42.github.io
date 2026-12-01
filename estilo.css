@@ -1,0 +1,40 @@
+:root {
+  color-scheme: dark;
+  font: 100%/1.65 system-ui, sans-serif;
+  background: #112121;
+  color: #ebf4ee;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+header, main, footer {
+  width: min(100% - 2.5rem, 42rem);
+  margin-inline: auto;
+}
+
+header { padding-block: 1.6rem; border-bottom: 1px solid #516c61; }
+.marca { color: inherit; font-weight: 700; }
+main { padding: clamp(2rem, 7vw, 5rem) 0 3rem; }
+h1, h2 { line-height: 1.15; }
+h1 { font-size: clamp(2.2rem, 8vw, 4.25rem); margin: 0; letter-spacing: -.045em; }
+h2 { font-size: 1.4rem; margin-top: 2rem; }
+.introducao { color: #b4dfcc; font-size: clamp(1.1rem, 4vw, 1.45rem); }
+a { color: #8de9bd; text-underline-offset: .16em; }
+a:focus-visible { outline: 2px solid #fbd491; outline-offset: 4px; }
+.botao {
+  display: inline-block;
+  padding: .6rem 1rem;
+  margin-top: .85rem;
+  background: #a5eccc;
+  color: #142920;
+  border-radius: .4rem;
+  font-weight: 700;
+}
+
+footer {
+  padding-block: 1rem 2rem;
+  border-top: 1px solid #516c61;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.25rem;
+}
